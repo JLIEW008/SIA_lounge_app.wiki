@@ -1,5 +1,6 @@
 ## Functionalities
 Before arrival at the airport (inbound/outbound), passengers seeking to use any of SIA lounges can visit the website to find a lounge with available spaces.
+
 ![Homepage KrisFlyer Gold Terminal 2]("/Screenshots/homepage-krisflyert2.png")
 
 ![Homepage SilverKris Terminal 2]("/Screenshots/homepage-krisflyert2.png")

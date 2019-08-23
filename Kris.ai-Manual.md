@@ -1,9 +1,12 @@
 ## Functionalities
 Before arrival at the airport (inbound/outbound), passengers seeking to use any of SIA lounges can visit the website to find a lounge with available spaces.
-![Homepage KrisFlyer Gold Terminal 2]("@Screenshots/homepage-krisflyert2.png")
-![Homepage SilverKris Terminal 2]("@Screenshots/homepage-krisflyert2.png")
-![Homepage KrisFlyer Gold Terminal 3]("@Screenshots/homepage-krisflyert2.png")
-![Homepage Silverkris Terminal 3]("@Screenshots/homepage-krisflyert2.png")
+![Homepage KrisFlyer Gold Terminal 2]("/Screenshots/homepage-krisflyert2.png")
+
+![Homepage SilverKris Terminal 2]("/Screenshots/homepage-krisflyert2.png")
+
+![Homepage KrisFlyer Gold Terminal 3]("/Screenshots/homepage-krisflyert2.png")
+
+![Homepage Silverkris Terminal 3]("/Screenshots/homepage-krisflyert2.png")
 
 Identification of available spaces (Staff)
 Upon arrival at the lounge, the staff can recommend free spaces to accomodate groups of passengers, or recommend quiter regions with lesser people.
